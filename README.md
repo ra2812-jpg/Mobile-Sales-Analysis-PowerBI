@@ -68,7 +68,7 @@ The dashboard provides analysis of:
 - Analysing business data to find useful insights.
 
 ## Conclusion
- This project helped me improve my practical skills in Power BI and understand how sales data can be converted into meaningful business insights.
+ 
 
 
 This project helped me improve my practical skills in Power BI and understand how sales data can be converted into meaningful business insights.
